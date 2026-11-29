@@ -13,8 +13,8 @@
  *   Uc algoritma, ortak fonksiyonlar, main ve karsilastirma bolumunun
  *   tamamini yazdi.
  *
- * Derleme : gcc -Wall -Wextra -o cpu_zamanlayici cpu_zamanlayici.c
- * Calistir: ./cpu_zamanlayici < girdi.txt
+ * Derleme : gcc -Wall -Wextra -o main main.c
+ * Calistir: ./main < girdi.txt
  */
 
 #include <stdio.h>

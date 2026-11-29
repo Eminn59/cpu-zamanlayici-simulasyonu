@@ -20,15 +20,15 @@ Tek kişilik grup: **Muhammed Emin Camcı**. Üç algoritmanın, ortak fonksiyon
 ## Derleme ve çalıştırma
 
 ```sh
-gcc -Wall -Wextra -o cpu_zamanlayici cpu_zamanlayici.c
-./cpu_zamanlayici < girdi.txt
+gcc -Wall -Wextra -o main main.c
+./main < girdi.txt
 ```
 
 Windows (PowerShell):
 
 ```powershell
-gcc -Wall -Wextra -o cpu_zamanlayici.exe cpu_zamanlayici.c
-Get-Content girdi.txt | .\cpu_zamanlayici.exe
+gcc -Wall -Wextra -o main.exe main.c
+Get-Content girdi.txt | .\main.exe
 ```
 
 ## Girdi biçimi
